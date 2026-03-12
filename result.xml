@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="13.659426999999999">
+<testsuite name="pomtest.spec.ts" timestamp="2026-03-09T07:52:26.596Z" hostname="chromium" tests="1" failures="1" skipped="0" time="11.768" errors="0">
+<testcase name="User can login, add product to the cart" classname="pomtest.spec.ts" time="11.768">
+<failure message="pomtest.spec.ts:11:5 User can login, add product to the cart" type="FAILURE">
+<![CDATA[  [chromium] › pomtest.spec.ts:11:5 › User can login, add product to the cart ──────────────────────
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for getByRole('link', { name: 'Add to cart' })
+        - waiting for navigation to finish...
+        - navigated to "https://www.demoblaze.com/cart.html"
+
+
+       at ../pages/HomePage.ts:41
+
+      39 |         })
+      40 |         await this.page.waitForTimeout(5000)
+    > 41 |         await this.addToCartButton.click()
+         |                                    ^
+      42 |     }
+      43 |
+      44 |     async gotoCart()
+        at HomePage.addProductToCart (/Users/mahadev.surase/PlaywrightAutomationWithTypescript/pages/HomePage.ts:41:36)
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

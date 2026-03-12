@@ -1,0 +1,7 @@
+File 1: Automation Notes
+
+Playwright is a modern automation framework. It supports Chromium,
+Firefox, and WebKit. It is widely used for end-to-end testing.
+
+Key Features: - Auto-waiting - Cross-browser testing - Parallel
+execution

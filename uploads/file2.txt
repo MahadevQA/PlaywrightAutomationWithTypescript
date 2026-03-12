@@ -1,0 +1,6 @@
+File 2: Python Notes
+
+Python is a popular programming language. It is widely used in
+automation, AI, and web development.
+
+Core Concepts: - Variables - Functions - OOP - Exception Handling

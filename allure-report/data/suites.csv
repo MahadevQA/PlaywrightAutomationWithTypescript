@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4099","Login test for user1","chromium","Sat Mar 07 22:41:10 IST 2026","passed","Sat Mar 07 22:41:14 IST 2026","","reporters.spec.ts","",""
+"","4059","Login test for user2","chromium","Sat Mar 07 22:41:16 IST 2026","passed","Sat Mar 07 22:41:20 IST 2026","","reporters.spec.ts","",""
+"","3840","Login test for user3","chromium","Sat Mar 07 22:41:20 IST 2026","passed","Sat Mar 07 22:41:24 IST 2026","","reporters.spec.ts","",""
